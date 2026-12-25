@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Navbar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #222;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: orange;
+        }
+
+        .menu {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .menu a:hover {
+            color: orange;
+        }
+
+        .buttons button {
+            padding: 8px 15px;
+            margin-left: 8px;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .cart {
+            background-color: orange;
+            color: white;
+        }
+
+        .login {
+            background-color: white;
+            color: black;
+        }
+
+        /* Hide checkbox and hamburger on desktop */
+        #check {
+            display: none;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .menu {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+                padding: 15px;
+            }
+
+            #check:checked ~ .menu {
+                display: flex;
+            }
+
+            .buttons {
+                display: none;
+                width: 100%;
+                text-align: center;
+                padding: 10px;
+            }
+
+            #check:checked ~ .buttons {
+                display: block;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">MyShop</div>
+
+        <input type="checkbox" id="check">
+
+        <label for="check" class="hamburger">☰</label>
+
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="buttons">
+            <button class="cart">Cart</button>
+            <button class="login">Login</button>
+        </div>
+
+    </nav>
+
+    <h1 style="text-align:center; margin-top:50px;">
+        Welcome to MyShop
+    </h1>
+
+    <p style="text-align:center; margin-top:15px;">
+        Your One Stop Online Shopping Store
+    </p>
+
+</body>
+</html>
