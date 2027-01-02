@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Cards</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+            margin-top: auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px white;
+        }
+        .card2{
+            background-color: blue;
+            width: 250px;
+            height: 250px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Basic</h2>
+            <p>Rs 0</p>
+            <p>1 project</p>
+        </div>
+
+        <div class="card2">
+            <h2>Pro</h2>
+            <p>Rs 499</p>
+            <p>10 projects</p>
+        </div>
+
+        <div class="card">
+            <h2>Team</h2>
+            <p>Rs 999</p>
+            <p>Unlimited</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
